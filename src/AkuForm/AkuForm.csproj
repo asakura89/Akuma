@@ -7,7 +7,4 @@
     <RootNamespace>Aku</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
-  <ItemGroup>
-    <Compile Remove="test/**;AkuForm.Avalonia/**" />
-  </ItemGroup>
 </Project>

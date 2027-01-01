@@ -8,6 +8,6 @@
     <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../../AkuForm.csproj" />
+    <ProjectReference Include="../../../src/AkuForm/AkuForm.csproj" />
   </ItemGroup>
 </Project>
