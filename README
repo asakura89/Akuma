@@ -13,8 +13,6 @@ test/data.sh    runs Databossy.cs natively on Linux with the possible SQLite pac
 
 Pictures from the runs are in test/screenshots/.
 
-System.Data.SQLite.dll, x64/ and x86/ are the old 1.0.96 files. Nothing uses them on this branch.
-
 Avalonia version
 ----------------
 
