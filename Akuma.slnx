@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AkuForm.Avalonia/AkuForm.Avalonia.csproj" />
+    <Project Path="src/AkuForm/AkuForm.csproj" />
+    <Project Path="src/Akuma.Avalonia/Akuma.Avalonia.csproj" />
+    <Project Path="src/Akuma/Akuma.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+  <Folder Name="/test/AkuForm/">
+    <Project Path="test/AkuForm/Demo/Demo.csproj" />
+  </Folder>
+  <Folder Name="/test/AkuForm/Avalonia/">
+    <Project Path="test/AkuForm/Avalonia/Avalonia.Demo.csproj" />
+  </Folder>
+  <Folder Name="/test/Akuma/">
+    <Project Path="test/Akuma/Data/Data.csproj" />
+    <Project Path="test/Akuma/Demo/Demo.csproj" />
+  </Folder>
+  <Folder Name="/test/Akuma/Avalonia/">
+    <Project Path="test/Akuma/Avalonia/Avalonia.Demo.csproj" />
+  </Folder>
+</Solution>
