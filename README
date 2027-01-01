@@ -1,0 +1,16 @@
+Akuma
+=====
+
+Small task timer.
+
+.NET 10 on this branch
+----------------------
+
+WinForms only runs on Windows. On Fedora it builds, and runs under Wine.
+
+test/wine.sh    runs the whole app under Wine: start and stop a task, check the grid, save a picture
+test/data.sh    runs Databossy.cs natively on Linux with the possible SQLite packages
+
+Pictures from the runs are in test/screenshots/.
+
+System.Data.SQLite.dll, x64/ and x86/ are the old 1.0.96 files. Nothing uses them on this branch.

@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Configuration;
 using System.Data;
+using System.Data.Common;
 using System.Drawing;
 using System.IO;
 using System.Linq;
@@ -54,15 +54,7 @@ namespace Akuma
 
         private void InitializeSqliteDbProvider()
         {
-            try
-            {
-                var configDs = ConfigurationManager.GetSection("system.data") as DataSet;
-                if (configDs != null)
-                    configDs.Tables[0]
-                        .Rows.Add("SQLite Data Provider", ".Net Framework Data Provider for SQLite",
-                            Provider, "System.Data.SQLite.SQLiteFactory, System.Data.SQLite");
-            }
-            catch { }
+            DbProviderFactories.RegisterFactory(Provider, System.Data.SQLite.SQLiteFactory.Instance);
         }
 
         private void InitializeDatabase()
@@ -399,14 +391,14 @@ namespace Akuma
             var sheet = workbook.CreateSheet("Akuma");
             var font = workbook.CreateFont();
             font.FontHeightInPoints = 10;
-            font.Color = NPOI.HSSF.Util.HSSFColor.WHITE.index;
+            font.Color = NPOI.HSSF.Util.HSSFColor.White.Index;
             font.FontName = "Arial";
-            font.Boldweight = (Int16)FontBoldWeight.BOLD;
+            font.IsBold = true;
 
             var style = workbook.CreateCellStyle();
-            style.FillBackgroundColor = NPOI.HSSF.Util.HSSFColor.GREY_25_PERCENT.index;
-            style.FillPattern = FillPatternType.SOLID_FOREGROUND;
-            style.Alignment = HorizontalAlignment.CENTER;
+            style.FillBackgroundColor = NPOI.HSSF.Util.HSSFColor.Grey25Percent.Index;
+            style.FillPattern = FillPattern.SolidForeground;
+            style.Alignment = HorizontalAlignment.Center;
 
             CreateHeader(ref sheet, style, font, dt);
             PopulateData(ref sheet, dt);
