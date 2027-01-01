@@ -16,8 +16,6 @@ WinForms only runs on Windows. On Fedora it builds, and runs under Wine.
 
 Pictures from the runs are in `test/screenshots/`.
 
-`build.cmd` and `AkuForm.nuspec` still describe the old .NET Framework build and do not work on this branch.
-
 Avalonia version
 ----------------
 
