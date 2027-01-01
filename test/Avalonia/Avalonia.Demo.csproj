@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Wine's ICU lacks functions .NET needs -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Akuma.Avalonia/Akuma.Avalonia.csproj" />
+  </ItemGroup>
+</Project>
