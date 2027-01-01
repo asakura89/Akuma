@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Databossy.cs;../../Model/TaskList.cs" />
+    <PackageReference Include="System.Data.SQLite" Version="2.0.5" />
+    <!-- NoNative=true shows what happens without the native library -->
+    <PackageReference Include="SourceGear.sqlite3" Version="3.55.0" Condition="'$(NoNative)' != 'true'" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" Condition="'$(NoNative)' != 'true'" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.16" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(NoNative)' == 'true'">
+    <DefineConstants>$(DefineConstants);NO_NATIVE</DefineConstants>
+  </PropertyGroup>
+</Project>
