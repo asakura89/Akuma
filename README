@@ -14,3 +14,21 @@ test/data.sh    runs Databossy.cs natively on Linux with the possible SQLite pac
 Pictures from the runs are in test/screenshots/.
 
 System.Data.SQLite.dll, x64/ and x86/ are the old 1.0.96 files. Nothing uses them on this branch.
+
+Avalonia version
+----------------
+
+Akuma.Avalonia/ is the same app on Avalonia 12, native on Windows and Linux.
+It shares Databossy.cs, Keywielder.cs and Model/ with the WinForms version and reads the same history.akm.
+
+dotnet run --project Akuma.Avalonia
+
+test/avalonia.sh         drives the real app natively: start, stop, expand, export, hide and show
+test/avalonia.sh wine    the same with the Windows build under Wine
+
+Differences from the WinForms version:
+
+- tray: one click instead of double click
+- tray on GNOME needs the AppIndicator extension; without it a hidden window cannot be reopened
+- Excel export keeps the first task (the WinForms version skips it)
+- "New Task" is left out, it did nothing
