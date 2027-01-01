@@ -8,10 +8,10 @@ Small task timer.
 
 WinForms only runs on Windows. On Fedora it builds, and runs under Wine.
 
-test/wine.sh    runs the whole app under Wine: start and stop a task, check the grid, save a picture
-test/data.sh    runs Databossy.cs natively on Linux with the possible SQLite packages
+test/Akuma/wine.sh    runs the whole app under Wine: start and stop a task, check the grid, save a picture
+test/Akuma/data.sh    runs Databossy.cs natively on Linux with the possible SQLite packages
 
-Pictures from the runs are in test/screenshots/.
+Pictures from the runs are in test/Akuma/screenshots/.
 
 Avalonia version
 ----------------
@@ -19,10 +19,10 @@ Avalonia version
 Akuma.Avalonia/ is the same app on Avalonia 12, native on Windows and Linux.
 It shares Databossy.cs, Keywielder.cs and Model/ with the WinForms version and reads the same history.akm.
 
-dotnet run --project Akuma.Avalonia
+dotnet run --project src/Akuma.Avalonia
 
-test/avalonia.sh         drives the real app natively: start, stop, expand, export, hide and show
-test/avalonia.sh wine    the same with the Windows build under Wine
+test/Akuma/avalonia.sh         drives the real app natively: start, stop, expand, export, hide and show
+test/Akuma/avalonia.sh wine    the same with the Windows build under Wine
 
 Differences from the WinForms version:
 

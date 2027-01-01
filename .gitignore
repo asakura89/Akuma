@@ -156,7 +156,7 @@ $RECYCLE.BIN/
 .DS_Store
 
 # local test output
-test/out/
+test/*/out/
 [Bb]in/
 [Oo]bj/
 *.akm

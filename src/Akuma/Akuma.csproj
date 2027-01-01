@@ -9,9 +9,6 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="test/**;Akuma.Avalonia/**" />
-  </ItemGroup>
-  <ItemGroup>
     <!-- 2.7.7 is Apache-2.0; 2.8.0 and up add a maintenance fee licence -->
     <PackageReference Include="NPOI" Version="2.7.7" />
     <PackageReference Include="System.Data.SQLite" Version="2.0.5" />

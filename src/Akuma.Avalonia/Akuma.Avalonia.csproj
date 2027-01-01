@@ -3,12 +3,12 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>Akuma</RootNamespace>
-    <ApplicationIcon>../schedule.ico</ApplicationIcon>
+    <ApplicationIcon>../Akuma/schedule.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <!-- shared with the WinForms version, unchanged -->
-    <Compile Include="../Databossy.cs;../Keywielder.cs;../Model/*.cs" />
-    <AvaloniaResource Include="../schedule.ico" Link="schedule.ico" />
+    <Compile Include="../Akuma/Databossy.cs;../Akuma/Keywielder.cs;../Akuma/Model/*.cs" />
+    <AvaloniaResource Include="../Akuma/schedule.ico" Link="schedule.ico" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />

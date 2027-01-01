@@ -7,6 +7,6 @@
     <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../../Akuma.Avalonia/Akuma.Avalonia.csproj" />
+    <ProjectReference Include="../../../src/Akuma.Avalonia/Akuma.Avalonia.csproj" />
   </ItemGroup>
 </Project>
