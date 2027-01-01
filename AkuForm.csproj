@@ -8,6 +8,6 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="test/**" />
+    <Compile Remove="test/**;AkuForm.Avalonia/**" />
   </ItemGroup>
 </Project>
